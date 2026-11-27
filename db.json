@@ -1,0 +1,40 @@
+
+{
+  "workshops": [
+    {
+      "id": 1,
+      "title": "Introduction to Machine Learning",
+      "fee": 2500,
+      "img": "https://placehold.co/300x180/2563eb/ffffff?text=ML",
+      "registered": false
+    },
+    {
+      "id": 2,
+      "title": "Data Visualization with Python",
+      "fee": 2000,
+      "img": "https://placehold.co/300x180/0d9488/ffffff?text=DV",
+      "registered": false
+    },
+    {
+      "id": 3,
+      "title": "Cyber Security Essentials",
+      "fee": 3000,
+      "img": "https://placehold.co/300x180/dc2626/ffffff?text=CS",
+      "registered": false
+    },
+    {
+      "id": 4,
+      "title": "Building Web Apps with React",
+      "fee": 3500,
+      "img": "https://placehold.co/300x180/7c3aed/ffffff?text=RW",
+      "registered": false
+    },
+    {
+      "id": 5,
+      "title": "Prompt Engineering Basics",
+      "fee": 1500,
+      "img": "https://placehold.co/300x180/d97706/ffffff?text=PE",
+      "registered": false
+    }
+  ]
+}
